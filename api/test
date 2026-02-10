@@ -1,0 +1,4 @@
+Name, Description, Priority, Step, Test Data, Expected Result
+Login Test, Verify login works, High, Enter username, valid user, Username accepted
+Login Test, Verify login works, High, Enter password, valid password, Password accepted
+Login Test, Verify login works, High, Click login, -, User logged in

@@ -1,0 +1,6 @@
+robotframework == 7.4.1
+robotframework-seleniumlibrary == 6.8.0
+selenium == 4.35.0
+pytest
+pytest-html
+schemathesis
